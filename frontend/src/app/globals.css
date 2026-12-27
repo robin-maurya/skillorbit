@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --background: #090b10;
+  --foreground: #f4f4f5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-container {
+  width: min(calc(100% - 2rem), 90rem);
+  margin-inline: auto;
+  padding-block: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .page-container {
+    width: min(calc(100% - 4rem), 90rem);
+    padding-block: 2rem;
+  }
+}
+
+[data-theme="light"] {
+  --background: #f4f5f7;
+  --foreground: #18181b;
+}
+
+[data-theme="light"] body {
+  background: #f4f5f7;
+  color: #18181b;
+}
+
+[data-theme="light"] .light-shell {
+  background: #f4f5f7;
+  color: #18181b;
+}
+
+[data-theme="light"] .light-shell aside,
+[data-theme="light"] .light-shell header,
+[data-theme="light"] .light-shell article,
+[data-theme="light"] .light-shell [class*="bg-[#10141c]"],
+[data-theme="light"] .light-shell [class*="bg-[#0b0e14]"],
+[data-theme="light"] .light-shell [class*="bg-[#090b10]"],
+[data-theme="light"] .light-shell [class*="bg-[#0d1017]"],
+[data-theme="light"] .light-shell [class*="bg-[#11151d]"] {
+  background: #ffffff !important;
+  color: #18181b;
+}
+
+[data-theme="light"] .light-shell [class*="border-white/"] {
+  border-color: rgb(24 24 27 / 14%) !important;
+}
+
+[data-theme="light"] .light-shell [class~="text-white"],
+[data-theme="light"] .light-shell [class~="text-zinc-50"],
+[data-theme="light"] .light-shell [class~="text-zinc-100"],
+[data-theme="light"] .light-shell [class~="text-zinc-200"],
+[data-theme="light"] .light-shell [class~="text-zinc-300"] {
+  color: #27272a !important;
+}
+
+[data-theme="light"] .light-shell [class~="text-zinc-400"],
+[data-theme="light"] .light-shell [class~="text-zinc-500"] {
+  color: #52525b !important;
+}
+
+[data-theme="light"] .light-shell [class~="text-zinc-600"] {
+  color: #71717a !important;
+}
+
+[data-theme="light"] .light-shell [class~="text-violet-200"],
+[data-theme="light"] .light-shell [class~="text-violet-300"],
+[data-theme="light"] .light-shell [class~="text-violet-400"] {
+  color: #6d28d9 !important;
+}
+
+[data-theme="light"] .light-shell [class~="text-red-300"] {
+  color: #b91c1c !important;
+}
+
+[data-theme="light"] .light-shell [class~="text-emerald-400"] {
+  color: #047857 !important;
+}
+
+[data-theme="light"] .light-shell [class~="text-amber-300"] {
+  color: #a16207 !important;
+}

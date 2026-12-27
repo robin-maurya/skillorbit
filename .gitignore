@@ -1,0 +1,40 @@
+# Environment variables and local secrets
+**/.env
+**/.env.*
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
+**/secrets/
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+
+# Local databases and runtime data
+**/data/
+**/*.mv.db
+**/*.trace.db
+
+# Dependencies, build output, and logs
+**/node_modules/
+**/.next/
+**/out/
+**/coverage/
+**/target/
+**/dist/
+**/build/
+**/*.log
+
+# Use the Maven wrapper instead of bundling a local Maven distribution
+/backend/bin/
+/backend/boot/
+/backend/conf/
+/backend/lib/
+/backend/LICENSE
+/backend/NOTICE
+/backend/README.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
